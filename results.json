@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-14T10:28:19.912276",
+  "scan_date": "2026-12-15T16:24:13.031177",
   "europe_jobs": [
     {
       "name": "CEPS",
@@ -7,7 +7,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.ceps.eu/who-we-are/join-ceps/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:21.283745"
+      "scanned_at": "2026-12-15T16:24:14.386375"
     },
     {
       "name": "ETUI",
@@ -15,7 +15,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://www.etui.org/about-etui/jobs-at-etui",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:21.494542"
+      "scanned_at": "2026-12-15T16:24:14.446462"
     },
     {
       "name": "Bruegel",
@@ -23,7 +23,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://www.bruegel.org/careers",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:21.721662"
+      "scanned_at": "2026-12-15T16:24:14.709744"
     },
     {
       "name": "TNO",
@@ -31,7 +31,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:22.253033"
+      "scanned_at": "2026-12-15T16:24:15.036370"
     },
     {
       "name": "Rathenau",
@@ -39,7 +39,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:22.829364"
+      "scanned_at": "2026-12-15T16:24:15.799078"
     },
     {
       "name": "AIAS-HSI (UvA)",
@@ -47,7 +47,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:25.827720"
+      "scanned_at": "2026-12-15T16:24:17.541694"
     },
     {
       "name": "IHS Vienna",
@@ -55,7 +55,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.ihs.ac.at/en/about/vacancies/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:26.650348"
+      "scanned_at": "2026-12-15T16:24:18.352446"
     },
     {
       "name": "WIFO",
@@ -63,7 +63,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.wifo.ac.at/en/about_wifo/career_opportunities",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:29.581336"
+      "scanned_at": "2026-12-15T16:24:19.819523"
     },
     {
       "name": "Bertelsmann Stiftung",
@@ -79,7 +79,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:28:30.848460"
+      "scanned_at": "2026-12-15T16:24:20.478076"
     },
     {
       "name": "NESTA",
@@ -105,7 +105,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:28:32.032356"
+      "scanned_at": "2026-12-15T16:24:21.114945"
     },
     {
       "name": "AlgorithmWatch",
@@ -113,7 +113,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:33.165130"
+      "scanned_at": "2026-12-15T16:24:22.140244"
     },
     {
       "name": "Fraunhofer IAO",
@@ -129,7 +129,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:28:33.881537"
+      "scanned_at": "2026-12-15T16:24:22.583082"
     },
     {
       "name": "Fraunhofer ISI",
@@ -137,7 +137,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:35.416465"
+      "scanned_at": "2026-12-15T16:24:23.035731"
     },
     {
       "name": "SINTEF",
@@ -145,7 +145,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.sintef.no/en/about-sintef/career/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:36.008354"
+      "scanned_at": "2026-12-15T16:24:23.558546"
     },
     {
       "name": "VTT",
@@ -166,7 +166,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:28:36.685264"
+      "scanned_at": "2026-12-15T16:24:24.495672"
     },
     {
       "name": "JRC (European Commission)",
@@ -174,7 +174,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:37.495708"
+      "scanned_at": "2026-12-15T16:24:25.153375"
     },
     {
       "name": "EUROFOUND",
@@ -182,7 +182,7 @@
       "keywords_found": [],
       "status": "error: 429 Client Error: Too Many Requests for url: https://www.eurofound.europa.eu/en/pages/vacancies",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:37.707965"
+      "scanned_at": "2026-12-15T16:24:25.469390"
     },
     {
       "name": "CEDEFOP",
@@ -190,7 +190,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:38.542381"
+      "scanned_at": "2026-12-15T16:24:26.323803"
     },
     {
       "name": "EU-OSHA",
@@ -198,7 +198,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:39.613786"
+      "scanned_at": "2026-12-15T16:24:27.306022"
     }
   ],
   "europe_universities": [
@@ -217,7 +217,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:28:40.633871"
+      "scanned_at": "2026-12-15T16:24:28.249119"
     },
     {
       "name": "Ghent University",
@@ -240,7 +240,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:28:41.766629"
+      "scanned_at": "2026-12-15T16:24:29.213773"
     },
     {
       "name": "Vrije Universiteit Brussel",
@@ -259,7 +259,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:28:43.425933"
+      "scanned_at": "2026-12-15T16:24:30.659793"
     },
     {
       "name": "Radboud University",
@@ -278,7 +278,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:28:44.652819"
+      "scanned_at": "2026-12-15T16:24:32.310993"
     },
     {
       "name": "University of Amsterdam",
@@ -289,7 +289,7 @@
       ],
       "status": "RELEVANT",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:44.974673"
+      "scanned_at": "2026-12-15T16:24:32.619703"
     },
     {
       "name": "Tilburg University",
@@ -297,7 +297,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:45.402896"
+      "scanned_at": "2026-12-15T16:24:33.185135"
     },
     {
       "name": "Erasmus University Rotterdam",
@@ -305,7 +305,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:46.140877"
+      "scanned_at": "2026-12-15T16:24:33.887168"
     },
     {
       "name": "Delft University of Technology",
@@ -314,8 +314,8 @@
         "postdoc",
         "research associate",
         "management",
-        "algorithmic control",
-        "diversity"
+        "human resources",
+        "algorithmic control"
       ],
       "status": "RELEVANT",
       "postings_found": [
@@ -325,17 +325,17 @@
           "deadline": null
         },
         {
-          "title": "PhD Position Numerical Analysis",
-          "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Numerical-Analysis-2628-CD/1373298757/",
+          "title": "PhD Positions Tactile Flight - Autonomous Drone Navigation Through Touch",
+          "url": "https://careers.tudelft.nl/job/Delft-PhD-Positions-Tactile-Flight-Autonomous-Drone-Navigation-Through-Touch-2628-CD/1377568457/",
           "deadline": null
         },
         {
-          "title": "PhD Positions on Silicon-Carbide Quantum Networks",
-          "url": "https://careers.tudelft.nl/job/Delft-PhD-Positions-on-Silicon-Carbide-Quantum-Networks-2628-CD/1374936757/",
+          "title": "Two PhD positions Cyber Security of Digital Substations for Power Grids Using AI",
+          "url": "https://careers.tudelft.nl/job/Delft-Two-PhD-positions-Cyber-Security-of-Digital-Substations-for-Power-Grids-Using-AI-2628-CD/1380173557/",
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:28:47.079964"
+      "scanned_at": "2026-12-15T16:24:34.841744"
     },
     {
       "name": "TU Munich",
@@ -355,7 +355,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:28:48.552320"
+      "scanned_at": "2026-12-15T16:24:35.877608"
     },
     {
       "name": "LMU Munich",
@@ -363,7 +363,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:49.518793"
+      "scanned_at": "2026-12-15T16:24:36.437739"
     },
     {
       "name": "University of Cologne",
@@ -393,7 +393,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:28:50.909301"
+      "scanned_at": "2026-12-15T16:24:37.425401"
     },
     {
       "name": "Humboldt University Berlin",
@@ -401,7 +401,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:51.578636"
+      "scanned_at": "2026-12-15T16:24:38.042036"
     },
     {
       "name": "University of Vienna",
@@ -409,7 +409,9 @@
       "keywords_found": [
         "postdoctoral",
         "postdoc",
-        "management"
+        "management",
+        "social science",
+        "social sciences"
       ],
       "status": "RELEVANT",
       "postings_found": [
@@ -429,7 +431,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:28:52.648507"
+      "scanned_at": "2026-12-15T16:24:39.007635"
     },
     {
       "name": "WU Vienna",
@@ -437,7 +439,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.wu.ac.at/en/hr/open-positions/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:54.062242"
+      "scanned_at": "2026-12-15T16:24:40.859355"
     },
     {
       "name": "University of Graz",
@@ -445,7 +447,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:54.815728"
+      "scanned_at": "2026-12-15T16:24:41.691016"
     },
     {
       "name": "TU Graz",
@@ -453,7 +455,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:28:55.405694"
+      "scanned_at": "2026-12-15T16:24:42.120385"
     }
   ],
   "japan_jobs": [
@@ -476,7 +478,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:29:42.688626"
+      "scanned_at": "2026-12-15T16:25:22.479475"
     },
     {
       "name": "UN University",
@@ -484,7 +486,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://careers.unu.edu/o/researcher",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:43.445198"
+      "scanned_at": "2026-12-15T16:25:23.283408"
     },
     {
       "name": "OECD Tokyo",
@@ -492,7 +494,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://www.oecd.org/careers/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:43.475181"
+      "scanned_at": "2026-12-15T16:25:23.315710"
     },
     {
       "name": "GRIPS",
@@ -500,7 +502,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.grips.ac.jp/en/about/jobs/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:44.303508"
+      "scanned_at": "2026-12-15T16:25:24.337131"
     },
     {
       "name": "RIETI",
@@ -508,7 +510,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.rieti.go.jp/en/about/recruitment.html",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:45.638972"
+      "scanned_at": "2026-12-15T16:25:26.393886"
     },
     {
       "name": "Recruit Works Institute",
@@ -516,7 +518,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:46.245917"
+      "scanned_at": "2026-12-15T16:25:27.515156"
     },
     {
       "name": "UTokyo PARI",
@@ -524,7 +526,7 @@
       "keywords_found": [],
       "status": "error: HTTPSConnectionPool(host='pari.u-tokyo.ac.jp', port=443): Max retries exceeded with url: /eng/ (Caused by NameResolutionError(\"HTTPSConnection(host='pari.u-tokyo.ac.jp', port=443): Failed to resolve 'pari.u-tokyo.ac.jp' ([Errno -2] Name or service not known)\"))",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:46.564451"
+      "scanned_at": "2026-12-15T16:25:27.858310"
     },
     {
       "name": "Asia Pacific Initiative",
@@ -560,7 +562,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:29:49.850686"
+      "scanned_at": "2026-12-15T16:25:30.348898"
     },
     {
       "name": "Mercari R4D",
@@ -568,7 +570,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:49.942858"
+      "scanned_at": "2026-12-15T16:25:30.461837"
     },
     {
       "name": "JILPT",
@@ -576,7 +578,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.jil.go.jp/english/about/recruit.html",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:50.955936"
+      "scanned_at": "2026-12-15T16:25:31.622326"
     }
   ],
   "japan_universities": [
@@ -596,15 +598,15 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:29:51.827459"
+      "scanned_at": "2026-12-15T16:25:32.292300"
     },
     {
       "name": "UTokyo Tokyo College (interdisciplinary, English)",
       "url": "https://www.tc.u-tokyo.ac.jp/en/recruit/",
       "keywords_found": [],
-      "status": "nothing relevant",
+      "status": "error: HTTPSConnectionPool(host='www.tc.u-tokyo.ac.jp', port=443): Max retries exceeded with url: /en/recruit/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:54.813118"
+      "scanned_at": "2026-12-15T16:25:33.612226"
     },
     {
       "name": "UTokyo Institute for Future Initiatives",
@@ -636,7 +638,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:29:57.180612"
+      "scanned_at": "2026-12-15T16:25:36.330145"
     },
     {
       "name": "Hitotsubashi University jobs",
@@ -644,7 +646,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:58.354151"
+      "scanned_at": "2026-12-15T16:25:37.428338"
     },
     {
       "name": "Waseda University jobs",
@@ -652,7 +654,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.waseda.jp/top/en/about/work/job-openings",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:59.284525"
+      "scanned_at": "2026-12-15T16:25:38.462507"
     },
     {
       "name": "Waseda Institute for Advanced Study (WIAS)",
@@ -660,7 +662,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.waseda.jp/inst/wias/en/recruitment/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:59.811257"
+      "scanned_at": "2026-12-15T16:25:39.129257"
     },
     {
       "name": "Keio University jobs",
@@ -679,7 +681,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:30:00.114229"
+      "scanned_at": "2026-12-15T16:25:41.233442"
     },
     {
       "name": "Sophia University jobs",
@@ -687,7 +689,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:00.851334"
+      "scanned_at": "2026-12-15T16:25:42.042535"
     },
     {
       "name": "ICU jobs",
@@ -712,7 +714,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:30:01.671692"
+      "scanned_at": "2026-12-15T16:25:42.156941"
     },
     {
       "name": "Meiji University jobs",
@@ -720,7 +722,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://www.meiji.ac.jp/seikei/koubo/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:02.446642"
+      "scanned_at": "2026-12-15T16:25:42.952857"
     },
     {
       "name": "Ritsumeikan APU jobs",
@@ -728,7 +730,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: 404 for url: https://en.apu.ac.jp/home/faculty/content1399/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:03.980203"
+      "scanned_at": "2026-12-15T16:25:44.401064"
     },
     {
       "name": "Rikkyo University jobs",
@@ -771,7 +773,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:30:04.851498"
+      "scanned_at": "2026-12-15T16:25:45.446285"
     },
     {
       "name": "Temple University Japan jobs",
@@ -779,7 +781,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:05.639958"
+      "scanned_at": "2026-12-15T16:25:45.945052"
     },
     {
       "name": "Tokyo Tech / Institute of Science Tokyo jobs",
@@ -787,7 +789,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:07.644281"
+      "scanned_at": "2026-12-15T16:25:48.112454"
     },
     {
       "name": "Chuo University jobs",
@@ -795,7 +797,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:09.194339"
+      "scanned_at": "2026-12-15T16:25:49.487794"
     }
   ],
   "japan_academic_boards": [
@@ -807,12 +809,12 @@
         "postdoc",
         "management",
         "wellbeing",
-        "monitoring"
+        "sem"
       ],
       "status": "RELEVANT",
       "postings_found": [
         {
-          "title": "Job posting search(730 job postings)",
+          "title": "Job posting search(693 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekTop?ln=1",
           "deadline": null
         },
@@ -832,32 +834,32 @@
           "deadline": null
         },
         {
-          "title": "Hokkaido district(24 job postings)",
+          "title": "Hokkaido district(20 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00001",
           "deadline": null
         },
         {
-          "title": "Tohoku district(27 job postings)",
+          "title": "Tohoku district(24 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00002",
           "deadline": null
         },
         {
-          "title": "Kanto district(242 job postings)",
+          "title": "Kanto district(238 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00003",
           "deadline": null
         },
         {
-          "title": "Hokuriku and Koshinetsu district(51 job postings)",
+          "title": "Hokuriku and Koshinetsu district(43 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00004",
           "deadline": null
         },
         {
-          "title": "Tokai district(19 job postings)",
+          "title": "Tokai district(18 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00005",
           "deadline": null
         },
         {
-          "title": "Kinki district(79 job postings)",
+          "title": "Kinki district(77 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00006",
           "deadline": null
         },
@@ -867,22 +869,22 @@
           "deadline": null
         },
         {
-          "title": "Shikoku district(6 job postings)",
+          "title": "Shikoku district(7 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00008",
           "deadline": null
         },
         {
-          "title": "Kyushu and Okinawa district(32 job postings)",
+          "title": "Kyushu and Okinawa district(31 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00009",
           "deadline": null
         },
         {
-          "title": "Others(243 job postings)",
+          "title": "Others(228 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=99999",
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:30:10.635423"
+      "scanned_at": "2026-12-15T16:25:50.866682"
     },
     {
       "name": "JREC-IN Social Science filter",
@@ -892,12 +894,12 @@
         "postdoc",
         "management",
         "wellbeing",
-        "monitoring"
+        "sem"
       ],
       "status": "RELEVANT",
       "postings_found": [
         {
-          "title": "Job posting search(730 job postings)",
+          "title": "Job posting search(693 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekTop?ln=1&bgCode1=02&bgCode2=0200",
           "deadline": null
         },
@@ -917,32 +919,32 @@
           "deadline": null
         },
         {
-          "title": "Hokkaido district(24 job postings)",
+          "title": "Hokkaido district(20 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00001",
           "deadline": null
         },
         {
-          "title": "Tohoku district(27 job postings)",
+          "title": "Tohoku district(24 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00002",
           "deadline": null
         },
         {
-          "title": "Kanto district(242 job postings)",
+          "title": "Kanto district(238 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00003",
           "deadline": null
         },
         {
-          "title": "Hokuriku and Koshinetsu district(51 job postings)",
+          "title": "Hokuriku and Koshinetsu district(43 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00004",
           "deadline": null
         },
         {
-          "title": "Tokai district(19 job postings)",
+          "title": "Tokai district(18 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00005",
           "deadline": null
         },
         {
-          "title": "Kinki district(79 job postings)",
+          "title": "Kinki district(77 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00006",
           "deadline": null
         },
@@ -952,22 +954,22 @@
           "deadline": null
         },
         {
-          "title": "Shikoku district(6 job postings)",
+          "title": "Shikoku district(7 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00008",
           "deadline": null
         },
         {
-          "title": "Kyushu and Okinawa district(32 job postings)",
+          "title": "Kyushu and Okinawa district(31 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00009",
           "deadline": null
         },
         {
-          "title": "Others(243 job postings)",
+          "title": "Others(228 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=99999",
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:30:11.945385"
+      "scanned_at": "2026-12-15T16:25:52.506329"
     },
     {
       "name": "Daigaku Jobs (Japanese board)",
@@ -975,7 +977,7 @@
       "keywords_found": [],
       "status": "error: HTTPSConnectionPool(host='jobs.daigaku.net', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.daigaku.net', port=443): Failed to resolve 'jobs.daigaku.net' ([Errno -2] Name or service not known)\"))",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:12.030722"
+      "scanned_at": "2026-12-15T16:25:52.580412"
     },
     {
       "name": "Times Higher Education Japan",
@@ -983,7 +985,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:12.316511"
+      "scanned_at": "2026-12-15T16:25:52.825026"
     }
   ],
   "postdoc_boards": [
@@ -991,8 +993,8 @@
       "name": "Euraxess",
       "url": "https://euraxess.ec.europa.eu/jobs/search",
       "keywords_found": [
+        "postdoctoral",
         "postdoc",
-        "research position",
         "psychology",
         "psychological",
         "behavioural science"
@@ -1005,7 +1007,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:30:38.144906"
+      "scanned_at": "2026-12-15T16:26:18.888689"
     },
     {
       "name": "Academic Positions",
@@ -1013,7 +1015,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://academicpositions.com/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:38.235513"
+      "scanned_at": "2026-12-15T16:26:18.997201"
     },
     {
       "name": "Nature Careers",
@@ -1031,7 +1033,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:30:38.748842"
+      "scanned_at": "2026-12-15T16:26:19.548441"
     },
     {
       "name": "ResearchGate Jobs",
@@ -1039,7 +1041,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://www.researchgate.net/jobs",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:38.794640"
+      "scanned_at": "2026-12-15T16:26:19.635954"
     },
     {
       "name": "Times Higher Education",
@@ -1054,7 +1056,7 @@
       "status": "RELEVANT",
       "postings_found": [
         {
-          "title": "Higher education’s global job boardSearch 1,121 academic & university jobs",
+          "title": "Higher education’s global job boardSearch 1,146 academic & university jobs",
           "url": "https://www.timeshighereducation.com/unijobs/",
           "deadline": null
         },
@@ -1064,7 +1066,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:30:38.981788"
+      "scanned_at": "2026-12-15T16:26:19.810555"
     },
     {
       "name": "Academic Transfer (NL)",
@@ -1072,7 +1074,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:40.213812"
+      "scanned_at": "2026-12-15T16:26:20.665940"
     },
     {
       "name": "Find a Postdoc",
@@ -1096,7 +1098,7 @@
           "deadline": "15 January 2027"
         }
       ],
-      "scanned_at": "2026-12-14T10:30:40.808057"
+      "scanned_at": "2026-12-15T16:26:22.796040"
     },
     {
       "name": "Jobs.ac.uk",
@@ -1104,7 +1106,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:41.504990"
+      "scanned_at": "2026-12-15T16:26:25.530282"
     },
     {
       "name": "EuroBrussels",
@@ -1112,7 +1114,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:42.543359"
+      "scanned_at": "2026-12-15T16:26:26.390460"
     },
     {
       "name": "CORDIS (Horizon Europe projects)",
@@ -1120,7 +1122,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:43.304434"
+      "scanned_at": "2026-12-15T16:26:27.039539"
     },
     {
       "name": "JREC-IN",
@@ -1130,12 +1132,12 @@
         "postdoc",
         "management",
         "wellbeing",
-        "monitoring"
+        "sem"
       ],
       "status": "RELEVANT",
       "postings_found": [
         {
-          "title": "Job posting search(730 job postings)",
+          "title": "Job posting search(693 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekTop?ln=1",
           "deadline": null
         },
@@ -1155,32 +1157,32 @@
           "deadline": null
         },
         {
-          "title": "Hokkaido district(24 job postings)",
+          "title": "Hokkaido district(20 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00001",
           "deadline": null
         },
         {
-          "title": "Tohoku district(27 job postings)",
+          "title": "Tohoku district(24 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00002",
           "deadline": null
         },
         {
-          "title": "Kanto district(242 job postings)",
+          "title": "Kanto district(238 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00003",
           "deadline": null
         },
         {
-          "title": "Hokuriku and Koshinetsu district(51 job postings)",
+          "title": "Hokuriku and Koshinetsu district(43 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00004",
           "deadline": null
         },
         {
-          "title": "Tokai district(19 job postings)",
+          "title": "Tokai district(18 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00005",
           "deadline": null
         },
         {
-          "title": "Kinki district(79 job postings)",
+          "title": "Kinki district(77 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00006",
           "deadline": null
         },
@@ -1190,22 +1192,22 @@
           "deadline": null
         },
         {
-          "title": "Shikoku district(6 job postings)",
+          "title": "Shikoku district(7 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00008",
           "deadline": null
         },
         {
-          "title": "Kyushu and Okinawa district(32 job postings)",
+          "title": "Kyushu and Okinawa district(31 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=00009",
           "deadline": null
         },
         {
-          "title": "Others(243 job postings)",
+          "title": "Others(228 job postings)",
           "url": "https://jrecin.jst.go.jp/seek/SeekJorSearch?fn=0&&area=99999",
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:30:44.371620"
+      "scanned_at": "2026-12-15T16:26:28.764695"
     }
   ],
   "news": [
@@ -1312,9 +1314,9 @@
       "query": "ETUI digital work"
     },
     {
-      "title": "Putting People at the Heart of the AI Revolution in Finance - Social Europe",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbGVzOGZKb2djSTY1Wi04OE5LZUk3ejBlM3NYMkt6SjBOUGI4S09kZFpNczJNaEo2Um9Ia3lmNlhwOGhaZVRjb19rLVJfem1CMHZLUW1xNExYajNfWmxPeFE4QmlVYkUzQTZVRkV3Mk9aTmVoTkV5dnk2aDZSTjdYZjlMcHVoaXlLMFhYSHVhYzE?oc=5",
-      "published": "Tue, 27 Jan 2026 08:00:00 GMT",
+      "title": "ETUI Documentalist and Communication Officer Vacancy 2026: Full-Time Permanent Position in Brussels (€4,128/Month) - Global South Opportunities",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZWFB4aFFQb2hLQUVEMVVhalcxc2pzY0dhVGE2REhHOFlTUG51N3VrX0dZbEVoWXVzOW12VEl4emNPNExhV090MzJLZHYwNVdNVmFzZmszU0E2SzVvMmotZGxob2w4ajd1?oc=5",
+      "published": "Wed, 16 Sep 2026 07:00:00 GMT",
       "query": "ETUI digital work"
     },
     {
@@ -1360,15 +1362,15 @@
       "query": "Bertelsmann Stiftung digitalization"
     },
     {
-      "title": "Study - Digitalization permeates the entire working world - Bertelsmann Stiftung",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaV95NzB0UTNLNy12Zi1aemxxeGh3NzJnUDFFUlpmZ3pucHl6U0lCX1I0WFg0aDdibkxwbjJBdDM4VlVtLWxmdTZtaWR1VFJCaUhxbFJPQlZ4QVFFSUliaEJzVUZROUNCeHdsUW41SFRQZklIZ0dGbXY1aHNibEhvLXJ3RjU2anhLemtKcDZTQ2Z0ZTdGZkYyS2tYWHdfS0NhQ1hTYVZ4ZGhFUEtfZXYxb0tySmZ0S2gw?oc=5",
-      "published": "Mon, 17 Aug 2020 07:00:00 GMT",
+      "title": "eupinions - One in two people in Germany and the United States want a better-functioning democracy - Bertelsmann Stiftung",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQa0FIcXhhdGpibkRBRHFVTEhydHZXMHlNNTE3X1o4QmZqUXdTR2ozaU5PQU9yakJzY2c1WG55REZUVGd4dkJlZTV3azM2STltT1lvbHFabDlHRVZrZG9YVy11anlFOXFrVjlnYkhBUWNKZ3VVYWJxeEZCNDlDeFUydDUzdC1JdEd1N01qanh2RzBZTmlMSjdGMW1VOXBMVHlnc2loakVlbENmMUhFVEVJZEtTejVJZ0VJaUxCRnBpekd5WjRjVUF4VlZvbUc2ZmhNVGliY2wtLWk3SEFVZmJ1RktlLUpySTFlR1daUXZ5aw?oc=5",
+      "published": "Wed, 02 Nov 2022 07:00:00 GMT",
       "query": "Bertelsmann Stiftung digitalization"
     },
     {
-      "title": "Award - Toomas Hendrik Ilves receives Reinhard Mohn Prize 2017 - Bertelsmann Stiftung",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNWxDRUtKZkF0T0NvdGpJeDVENjVzZENweXhtcmJNSE1oWFEtdnpyVDZ3MjRGdkZLVnliVFJOeWkzTUxsUDdxbzBXdGUzcHhneEJBN2J2ZzVaUmRaRThoVzN4aUstV3FkSW0yR3NDV05DWW5sZVpHOTZVTE5TNTYxQThPVm80WWt4YjJpSFh4NHJqamcwWFhnaHg0WnlXOUNTUGdMaVl1MW5WMWhYakVya1RxTERRVTI5LTNhR2FzVHJRZw?oc=5",
-      "published": "Thu, 29 Jun 2017 07:00:00 GMT",
+      "title": "Award - Toomas Hendrik Ilves receives the Reinhard Mohn Prize 2017 - Bertelsmann Stiftung",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb1Q1WG9jX01YOUpfdG1OSmRZZHRWUjNPMTNLTVdnWWozZWxDbThsWUxDQkoydTZ1eVBqODFZQ1VxSGpVYkVKbWxkcWFtbjNGWXYySHJNWHVPUGdER2UwWkFZX1BjQzYwQXYyWVpGV2l2U2VQNjN0SkZfcVkxbmFVcnBIV01ETXFqRTlQcWxOMmczeEFvRjQwbDFVNlhRSXYtUXVkMjI4OUhoLXE3UFcydHdFVENBTWVESzQwVGFKVzVtZlVwVEpn?oc=5",
+      "published": "Thu, 26 Jan 2017 08:00:00 GMT",
       "query": "Bertelsmann Stiftung digitalization"
     },
     {
@@ -1378,15 +1380,15 @@
       "query": "ILO future of work AI"
     },
     {
-      "title": "“The future of work will not be determined by technology alone,” says ILO Director-General - International Labour Organization",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQc2t1a2lrUHFZR3M3azZTekJQSEhkQ0lEMkdXb3BOUmYzVDBPRWEwX0lvaVNKUlotRmctcy15aUdmbi1qaGpuZnJnS1JhMFJKdHhLQkw4cDhsMDJSUDQ4LUh2OHo1M2JQdS01OWhwVG01ak5WeTJxbFpRMnE1ekNOWEhVOEdkX3A1N21pN0dHXy02Y1NIZXBCZmVralFmdVZVUG0zRFl3bFZTYTc2YUJkSTZzeHh4LUhsUkF3dDgzVmZoT2xCWlJhQW5rNG9wZw?oc=5",
-      "published": "Tue, 02 Jun 2026 07:00:00 GMT",
+      "title": "Making AI work for decent work: ILO calls for human-centred approach as Viet Nam accelerates digital transformation - International Labour Organization",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX01Wa2haX1VWYTFWeTZTQVlhRFNLN0Vpd1dybFVrX0xuTlhWVkxyRUhvcmJCMXFvVzUxcHBfemxwOXlYNzdISFJBQ2lxR3FxUjUxXy0wLWJhMlZmUVdpTWF1WDZDX0tMbEd5RE1lZTJ6dkNzcmU2WGVyTVdNLWRJYlMyQzZJWU84MHpWNjVNVExlMTVUNDE3akZjZ2Z6UHFocmNyLQ?oc=5",
+      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
       "query": "ILO future of work AI"
     },
     {
-      "title": "Harnessing digitalization and AI for higher productivity, stronger enterprises and better jobs in Viet Nam - International Labour Organization",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPODhaMk1PUnF4X2NVU1F2MEUxS2stQV9ZLTJfTXE0TUlITFBLdDRETHJyeHl0S0RFWGt1WDFYOWgzdUpiTVhmNzBpemdYb3QydU1yZzNYV21Td0t2UGdaVFVpQmRMZmE4TFdwMVNTLUtmejB4Z3RycGdnb2o0dHZOV1ozeWt0ZU5yOGxiRFJ3dFRjRXNwUmNjaGdsTXNkUnZxSmZTUHQtLXZtMVE?oc=5",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "title": "African Governments, Employers and Unions Adopt Windhoek Declaration on AI and the Future of Work - iAfrica.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaEVlODU3dEQwZUV6VFh4aFRiOVVjYzZuX3ZDZUtSY1hWNzRqZDFYQW1NUGtrMkkxaVlzODJKQkNhRGFVT2J2d0pjVHFIcGE4Z1hFTlVsZGNJRnFpam9YMVNYZDVBLWJVZkVrOUhzcHRzcFd0N3lrY1FSd2FyRkttS0VpUkdKb3hTNFQxcmlVcDNBb0x5X2xqWkY4ajJWSm5ZTlREV0luS21BX2I5d3J0SFV6elZTdUJl?oc=5",
+      "published": "Mon, 14 Dec 2026 13:30:53 GMT",
       "query": "ILO future of work AI"
     },
     {
@@ -1413,9 +1415,9 @@
       "name": "IZA Institute of Labor Economics (Bonn)",
       "url": "https://www.iza.org/en/jobs",
       "keywords_found": [],
-      "status": "error: 404 Client Error: Not Found for url: https://www.iza.org/en/jobs",
+      "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:01.195821"
+      "scanned_at": "2026-12-15T16:24:48.124217"
     },
     {
       "name": "CPB Netherlands Bureau for Economic Policy Analysis",
@@ -1423,7 +1425,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:02.280445"
+      "scanned_at": "2026-12-15T16:24:49.056429"
     },
     {
       "name": "DIW Berlin (German Institute for Economic Research)",
@@ -1431,7 +1433,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:03.628831"
+      "scanned_at": "2026-12-15T16:24:50.111369"
     },
     {
       "name": "IFAU Sweden (labour market policy evaluation)",
@@ -1439,7 +1441,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.ifau.se/en/About-IFAU/Vacancies/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:04.469819"
+      "scanned_at": "2026-12-15T16:24:50.815887"
     },
     {
       "name": "IAB Germany (Institute for Employment Research)",
@@ -1447,7 +1449,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://iab.de/en/iab/jobs.aspx",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:06.353142"
+      "scanned_at": "2026-12-15T16:24:52.141218"
     },
     {
       "name": "WZB Berlin Social Science Center",
@@ -1455,7 +1457,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:08.296989"
+      "scanned_at": "2026-12-15T16:24:53.616160"
     },
     {
       "name": "ZEW Mannheim (Centre for European Economic Research)",
@@ -1463,7 +1465,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.zew.de/en/about-zew/careers",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:09.419616"
+      "scanned_at": "2026-12-15T16:24:54.444577"
     },
     {
       "name": "LISER Luxembourg (work, health, labour market)",
@@ -1471,7 +1473,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.liser.lu/jobs.cfm",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:11.057586"
+      "scanned_at": "2026-12-15T16:24:56.119508"
     },
     {
       "name": "OECD careers",
@@ -1479,7 +1481,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://www.oecd.org/careers/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:11.259036"
+      "scanned_at": "2026-12-15T16:24:56.189663"
     },
     {
       "name": "ILO Geneva careers",
@@ -1487,7 +1489,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.ilo.org/global/about-the-ilo/employment/lang--en/index.htm",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:12.077449"
+      "scanned_at": "2026-12-15T16:24:56.721232"
     },
     {
       "name": "World Bank jobs",
@@ -1495,7 +1497,7 @@
       "keywords_found": [],
       "status": "error: HTTPSConnectionPool(host='jobs.worldbank.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.worldbank.org', port=443): Failed to resolve 'jobs.worldbank.org' ([Errno -2] Name or service not known)\"))",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:12.127298"
+      "scanned_at": "2026-12-15T16:24:56.993997"
     },
     {
       "name": "Eurofound",
@@ -1503,7 +1505,7 @@
       "keywords_found": [],
       "status": "error: 429 Client Error: Too Many Requests for url: https://www.eurofound.europa.eu/en/about-eurofound/recruitment",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:12.230747"
+      "scanned_at": "2026-12-15T16:24:57.060183"
     },
     {
       "name": "CBS Statistics Netherlands",
@@ -1511,7 +1513,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:20.178470"
+      "scanned_at": "2026-12-15T16:24:58.339167"
     },
     {
       "name": "ONS UK Office for National Statistics",
@@ -1519,7 +1521,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:20.650716"
+      "scanned_at": "2026-12-15T16:24:58.824210"
     },
     {
       "name": "Destatis Germany Federal Statistical Office",
@@ -1527,7 +1529,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.destatis.de/EN/About-Us/Careers/_node.html",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:21.277237"
+      "scanned_at": "2026-12-15T16:24:59.486876"
     },
     {
       "name": "Statistik Austria",
@@ -1535,7 +1537,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:22.509175"
+      "scanned_at": "2026-12-15T16:25:00.583938"
     },
     {
       "name": "Ipsos careers",
@@ -1543,7 +1545,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:22.704740"
+      "scanned_at": "2026-12-15T16:25:00.851542"
     },
     {
       "name": "Kantar careers",
@@ -1551,7 +1553,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:23.664970"
+      "scanned_at": "2026-12-15T16:25:01.929481"
     },
     {
       "name": "GfK careers",
@@ -1559,7 +1561,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:24.442596"
+      "scanned_at": "2026-12-15T16:25:02.434584"
     },
     {
       "name": "Gallup careers",
@@ -1567,7 +1569,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.gallup.com/careers/home.aspx",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:24.691803"
+      "scanned_at": "2026-12-15T16:25:02.659484"
     },
     {
       "name": "BCG Henderson Institute careers",
@@ -1575,7 +1577,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://www.bcg.com/careers",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:24.740501"
+      "scanned_at": "2026-12-15T16:25:02.786032"
     },
     {
       "name": "Deloitte Human Capital research careers",
@@ -1583,7 +1585,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.deloitte.com/global/en/pages/careers/articles/join-deloitte.html",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:25.237830"
+      "scanned_at": "2026-12-15T16:25:03.464803"
     },
     {
       "name": "Philips careers",
@@ -1591,7 +1593,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:26.647847"
+      "scanned_at": "2026-12-15T16:25:04.320301"
     },
     {
       "name": "Unilever careers",
@@ -1599,7 +1601,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:26.826974"
+      "scanned_at": "2026-12-15T16:25:04.641223"
     },
     {
       "name": "ING Group careers",
@@ -1607,7 +1609,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:27.423857"
+      "scanned_at": "2026-12-15T16:25:05.683715"
     },
     {
       "name": "Spotify jobs",
@@ -1615,7 +1617,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:27.658226"
+      "scanned_at": "2026-12-15T16:25:05.908888"
     },
     {
       "name": "Booking.com careers",
@@ -1623,7 +1625,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://careers.booking.com/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:27.744229"
+      "scanned_at": "2026-12-15T16:25:05.997739"
     },
     {
       "name": "3ie International Initiative for Impact Evaluation",
@@ -1631,7 +1633,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.3ieimpact.org/about-3ie/work-3ie",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:28.362974"
+      "scanned_at": "2026-12-15T16:25:07.444473"
     },
     {
       "name": "J-PAL Europe",
@@ -1647,7 +1649,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:29:28.457407"
+      "scanned_at": "2026-12-15T16:25:07.619019"
     },
     {
       "name": "Mathematica careers",
@@ -1655,7 +1657,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://www.mathematica.org/career-opportunities",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:28.682858"
+      "scanned_at": "2026-12-15T16:25:07.833561"
     },
     {
       "name": "ICF International Europe",
@@ -1663,15 +1665,15 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:29.467411"
+      "scanned_at": "2026-12-15T16:25:08.761800"
     },
     {
       "name": "Mercer careers",
       "url": "https://careers.mercer.com/",
       "keywords_found": [],
-      "status": "error: HTTPSConnectionPool(host='careers.mercer.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mercer.com', port=443) at 0x7f767d0c3410>, 'Connection to careers.mercer.com timed out. (connect timeout=12)'))",
+      "status": "error: HTTPSConnectionPool(host='careers.mercer.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mercer.com', port=443) at 0x7c80609dbc10>, 'Connection to careers.mercer.com timed out. (connect timeout=12)'))",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:41.592817"
+      "scanned_at": "2026-12-15T16:25:20.862820"
     },
     {
       "name": "Willis Towers Watson careers",
@@ -1679,7 +1681,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:29:42.098265"
+      "scanned_at": "2026-12-15T16:25:21.635558"
     },
     {
       "name": "Korn Ferry careers",
@@ -1705,7 +1707,7 @@
           "deadline": null
         }
       ],
-      "scanned_at": "2026-12-14T10:29:42.176707"
+      "scanned_at": "2026-12-15T16:25:21.768654"
     }
   ],
   "japan_orgs_expanded": [
@@ -1715,7 +1717,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:12.833946"
+      "scanned_at": "2026-12-15T16:25:53.282227"
     },
     {
       "name": "Japan Productivity Center",
@@ -1723,7 +1725,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:13.799393"
+      "scanned_at": "2026-12-15T16:25:54.126247"
     },
     {
       "name": "World Bank Tokyo office",
@@ -1731,7 +1733,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:13.979960"
+      "scanned_at": "2026-12-15T16:25:54.326148"
     },
     {
       "name": "UNDP Japan",
@@ -1739,7 +1741,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://www.undp.org/japan",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:14.188228"
+      "scanned_at": "2026-12-15T16:25:54.592749"
     },
     {
       "name": "UNICEF Japan",
@@ -1747,7 +1749,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:15.151503"
+      "scanned_at": "2026-12-15T16:25:55.185593"
     },
     {
       "name": "Persol Research and Consulting",
@@ -1755,7 +1757,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:15.948260"
+      "scanned_at": "2026-12-15T16:25:55.986449"
     },
     {
       "name": "Pasona Group",
@@ -1763,7 +1765,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:17.857302"
+      "scanned_at": "2026-12-15T16:25:58.719407"
     },
     {
       "name": "McKinsey Japan careers",
@@ -1771,7 +1773,7 @@
       "keywords_found": [],
       "status": "error: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=12)",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:29.904984"
+      "scanned_at": "2026-12-15T16:26:10.779019"
     },
     {
       "name": "Deloitte Japan careers",
@@ -1779,7 +1781,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.deloitte.com/jp/en/pages/careers/articles/careers-home.html",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:30.276254"
+      "scanned_at": "2026-12-15T16:26:11.493181"
     },
     {
       "name": "Accenture Japan careers",
@@ -1787,7 +1789,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.accenture.com/jp-en/careers",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:30.638564"
+      "scanned_at": "2026-12-15T16:26:11.695486"
     },
     {
       "name": "Intage Research",
@@ -1795,7 +1797,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:30.915639"
+      "scanned_at": "2026-12-15T16:26:11.811251"
     },
     {
       "name": "Macromill",
@@ -1803,7 +1805,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:32.389917"
+      "scanned_at": "2026-12-15T16:26:13.186587"
     },
     {
       "name": "NISTEP National Institute of Science and Technology Policy",
@@ -1811,7 +1813,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:34.146161"
+      "scanned_at": "2026-12-15T16:26:15.002476"
     },
     {
       "name": "National Institute of Population and Social Security Research",
@@ -1819,7 +1821,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://www.ipss.go.jp/s-info/e/Employ/Employ.asp",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:34.811823"
+      "scanned_at": "2026-12-15T16:26:15.809175"
     },
     {
       "name": "Nippon Foundation",
@@ -1827,7 +1829,7 @@
       "keywords_found": [],
       "status": "error: 404 Client Error: Not Found for url: https://en.nippon-foundation.or.jp/who/jobs",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:37.157282"
+      "scanned_at": "2026-12-15T16:26:17.951112"
     },
     {
       "name": "Sasakawa Peace Foundation",
@@ -1835,7 +1837,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://www.spf.org/en/about/jobs.html",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:37.777558"
+      "scanned_at": "2026-12-15T16:26:18.557943"
     }
   ],
   "postdoc_boards_expanded": [
@@ -1845,7 +1847,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://www.devex.com/jobs/search",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:44.502670"
+      "scanned_at": "2026-12-15T16:26:28.939077"
     },
     {
       "name": "ReliefWeb (UN/NGO jobs)",
@@ -1853,7 +1855,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:44.851885"
+      "scanned_at": "2026-12-15T16:26:29.169625"
     },
     {
       "name": "EuroBrussels (EU policy jobs)",
@@ -1861,7 +1863,7 @@
       "keywords_found": [],
       "status": "error: HTTPSConnectionPool(host='www.eurbrussels.com', port=443): Max retries exceeded with url: /jobs_list.html (Caused by NameResolutionError(\"HTTPSConnection(host='www.eurbrussels.com', port=443): Failed to resolve 'www.eurbrussels.com' ([Errno -2] Name or service not known)\"))",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:44.921917"
+      "scanned_at": "2026-12-15T16:26:29.231933"
     },
     {
       "name": "Euractiv Jobs",
@@ -1869,7 +1871,7 @@
       "keywords_found": [],
       "status": "nothing relevant",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:46.064258"
+      "scanned_at": "2026-12-15T16:26:30.306313"
     },
     {
       "name": "GaijinPot Jobs (English jobs in Japan)",
@@ -1877,7 +1879,7 @@
       "keywords_found": [],
       "status": "error: 403 Client Error: Forbidden for url: https://jobs.gaijinpot.com/",
       "postings_found": [],
-      "scanned_at": "2026-12-14T10:30:46.136243"
+      "scanned_at": "2026-12-15T16:26:30.449954"
     }
   ]
 }
